@@ -26,12 +26,14 @@ setInterval(() => {
 
 // Start Chat
 function register() {
-  let go = confirm(
-    "JISAJILI ILI UENDELE KUCHATI NA UPATE PESA.\n\nBonyeza OK kuendelea."
+  const go = confirm(
+    "JISAJILI ILI UENDELEE NA CHAT\n\n" +
+    "Unatakiwa kujisajili kwenye HASTAN GLOBE ili kuendelea kuchat.\n\n" +
+    "Ada ya usajili: TSh 10,000/=\n\n" +
+    "Bonyeza OK kuendelea na usajili."
   );
 
   if (go) {
-    window.location.href =
-      "https://kozenasite.site/register?ref=Anselemi95";
+    window.location.href = "https://hastanglobe.online/register";
   }
 }
